@@ -1,0 +1,17 @@
+{
+    "display_name": "ULK Cloud",
+    "author": "ULK Cloud",
+    "version": "1.0.0",
+    "homePage": "https://github.com/UNTILUKA/SillyTavern-ULKCloud",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": true,
+    "minimum_client_version": "1.20.0",
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    }
+}
